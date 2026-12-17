@@ -1,0 +1,16 @@
+2026-12-17 12:07:26,472 INFO Accepted probe from Alice
+2026-12-17 12:21:40,108 INFO Accepted probe from Alice
+2026-12-17 12:23:45,170 WARNING Transfer to 127.0.0.1:6304 failed ([WinError 10061] No connection could be made because the target machine actively refused it)
+2026-12-17 12:23:50,557 INFO Accepted probe from Bob
+2026-12-17 12:25:21,870 INFO Accepted probe from Bob
+2026-12-17 12:26:17,434 INFO Accepted probe from Bob
+2026-12-17 12:33:30,623 INFO Accepted probe from Bob
+2026-12-17 12:33:47,616 INFO Accepted text from Bob
+2026-12-17 12:33:58,552 INFO Accepted text from Bob
+2026-12-17 12:35:59,236 INFO Accepted probe from Bob
+2026-12-17 12:37:49,369 WARNING Transfer to 127.0.0.1:6304 failed ([WinError 10061] No connection could be made because the target machine actively refused it)
+2026-12-17 13:02:50,287 INFO Accepted probe from Bob
+2026-12-17 13:03:42,930 INFO Accepted probe from Bob
+2026-12-17 13:03:46,177 INFO Accepted text from Bob
+2026-12-17 13:03:59,161 INFO Accepted photo from Bob
+2026-12-17 13:04:13,043 WARNING Transfer to 127.0.0.1:6304 failed ([WinError 10061] No connection could be made because the target machine actively refused it)
